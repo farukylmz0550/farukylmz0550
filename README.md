@@ -35,7 +35,7 @@ Infrastructure & Workflow
 ---
 
 ### 📖 My Personal Favorite Projects
-- 📚[KatipCelebi](https://github.com/farukylmz0550/KatipCelebi) - My favorite personal project! A local-first, GPLv3 licensed library management desktop application built with Python and PyQt6, featuring a clean Adwaita & Material Design 3 UI.
+- [📚 Book Shelf - Web](https://github.com/farukylmz0550/bookshelf-web) - My favorite personal project! A local-first, GPLv3 licensed library management website project
  
 ---
 
