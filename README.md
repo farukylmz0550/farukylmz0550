@@ -1,44 +1,25 @@
-<h2 align="center">👋 Hey, I'm Faruk</h2>
+# Hello, I'm Faruk!
 
-<p align="center">
-  Maker, tinkerer, hardware enjoyer.<br>
-  I build stuff, break stuff, fix stuff. Mostly in that order.
-</p>
+I like technology, learning new things, and building my own systems.
 
-### 🎧 What I'm Into
-- Microcontroller & hardware projects 🛠️
-- Music + random creative ideas 🎵
----
+I'm interested in open-source software. I believe software should be free, easy to access, and easy to change.
 
-### 🛠 Technologies I have experience with
+### My Interests
 
-Core & Dev
+- Linux and open-source software
+- Servers, Docker, and self-hosting
+- Maker projects and electronics
+- Books and literature
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Qt](https://img.shields.io/badge/Qt-%23217346.svg?style=for-the-badge&logo=Qt&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
+### My Projects
 
-Hardware & System
- 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![FreeCAD](img.shields.io/badge/FreeCAD-%23006699.svg?style=for-the-badge&logo=freecad&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+- **Bookshelf:** An app to manage my personal book collection.
+- **FetchFolio:** My personal website and portfolio project.
+- **Tank-Atışı:** A tank simulation based on physics.
+- **Macropad:** A project to build my own macropad.
 
-Infrastructure & Workflow
+### My Approach
 
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+I use AI to help me write code. But I want to make the main decisions about my projects. The ideas and direction should be mine.
 
----
-
-### 📖 My Personal Favorite Projects
-- [📚 Book Shelf - Web](https://github.com/farukylmz0550/bookshelf-web) - My favorite personal project! A local-first, GPLv3 licensed library management website project
- 
----
-
-### ✨ Fun Fact
-- 🦉 My favorite animal is the owl.
-- 👓 I wear glasses and I'm a high school student.
+I always enjoy learning, trying new things, and making new projects.
