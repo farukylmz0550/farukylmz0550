@@ -14,7 +14,7 @@ I'm interested in open-source software. I believe software should be free, easy 
 ### My Projects
 
 - **Bookshelf:** An app to manage my personal book collection.
-- **FetchFolio:** My personal website and portfolio project.
+- **FetchFolio Next:** My personal website and portfolio project.
 - **Tank-Atışı:** A tank simulation based on physics.
 - **Macropad:** A project to build my own macropad.
 
